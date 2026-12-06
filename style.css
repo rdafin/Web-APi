@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(circle, rgba(40, 40, 40, 0.9) 0%, rgba(253, 187, 45, 1) 100%);
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  padding: 40px 20px;
+  color: white;
+}
+
+.main-container {
+  background: rgb(41, 33, 33);
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 2px solid #0033ff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+#header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #cccccc;
+  font-size: 14px;
+}
+
+.status-message {
+  text-align: center;
+  font-size: 18px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.error-text {
+  color: #ff4d4d;
+  background: rgba(255, 77, 77, 0.1);
+  border: 1px solid #ff4d4d;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* Grid Responsif untuk Kartu */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.user-card {
+  background: rgb(55, 46, 46);
+  border: 1px solid white;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  border-color: #2e60ea;
+}
+
+.user-card h3 {
+  color: #fdbb2d;
+  font-size: 20px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #555;
+  padding-bottom: 8px;
+}
+
+.user-card p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: #eaeaea;
+}
+
+.user-card strong {
+  color: #9eb7fd;
+}
